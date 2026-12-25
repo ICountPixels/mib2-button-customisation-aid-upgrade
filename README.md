@@ -24,13 +24,18 @@ dot redrawn, only the Google logo is original:
 A video of Google Maps in action on the cluster is coming soon. For privacy reasons I had to make the map unrecognisable
 for now.
 
-## Good to know
+## Disclaimer
 
-This changes software in the car. Even if you do everything correctly, some risk always remains. In the worst case the
-centre screen stays black, so test the way back first and work on it only while parked.
+**Legal requirements and personal health conditions always take precedence over anything described here.** Please check
+what applies to you before using it, for example traffic law, vehicle approval, insurance and warranty.
 
 Moving text on the cluster can be very distracting for some people, especially with ADHD. Everyone decides for themselves
 whether to use it, at their own risk.
+
+This modifies software in the car. Even if you do everything correctly, some risk always remains. In the worst case the
+centre screen stays black, so test the way back first and work on it only while parked.
+
+**About this project**
 
 - **I have no programming skills.** I made the decisions, pressed the buttons in the car and took the videos.
 - **Everything that had not already been tested by others was built, tested and safeguarded by Claude Opus 5.6.**
