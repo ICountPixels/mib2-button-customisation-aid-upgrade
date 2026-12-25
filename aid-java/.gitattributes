@@ -1,0 +1,2 @@
+*.jar -text
+*.conf text eol=crlf

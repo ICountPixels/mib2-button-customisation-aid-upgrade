@@ -1,0 +1,2 @@
+*.apk -text
+*.keystore -text

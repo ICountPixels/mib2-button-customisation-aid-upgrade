@@ -1,0 +1,13 @@
+# Never publish firmware or anything built from it
+firmware/*
+!firmware/README.md
+*.jar
+*.jxe
+*.class
+*.apk
+*.keystore
+*.log
+einspielen/jars/*
+!einspielen/jars/README.md
+aid-java/ergebnis/
+aid-java/src/golfaid/TachoHoerer.java

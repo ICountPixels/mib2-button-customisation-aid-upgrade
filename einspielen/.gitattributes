@@ -1,0 +1,4 @@
+*.ps1 -text
+*.cmd -text
+*.conf -text
+*.jar -text
