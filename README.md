@@ -1,4 +1,10 @@
-# Voice key remapping and live lyrics on the VW digital cluster (MIB2.5 High)
+# MIB2 Button Customisation & AID Upgrade
+
+**Voice key remapping and live lyrics on the VW digital cluster (AID), MIB2.5 High**
+
+> [!IMPORTANT]
+> I share these experiences **for information only**. **I do not provide help or support if you run into problems.**
+> Use at your own risk.
 
 An add-on for [MacsInSpace/mib-cluster-map](https://github.com/MacsInSpace/mib-cluster-map), which puts the phone's
 Google Maps on the digital cluster. This repository adds two things on top of it:
@@ -19,7 +25,7 @@ dot redrawn, only the Google logo is original:
 ## Read this first
 
 > [!CAUTION]
-> **Everything here is at your own risk.** I only share what I found out. No warranty, no support promise. These
+> **Everything here is at your own risk.** I only share what I found out. No warranty, no support. These
 > changes replace a file on the head unit. A mistake can leave the centre screen black. Use it only on a car you own,
 > only while parked, and only once you have a tested way back.
 > Moving text can distract. Do not operate this or read lyrics while driving.
