@@ -5,6 +5,8 @@
 > [!IMPORTANT]
 > I share these experiences **for information only**. **I do not provide help or support if you run into problems.**
 > Use at your own risk.
+>
+> Issues are open so that users can help each other. I cannot provide support myself.
 
 An add-on for [MacsInSpace/mib-cluster-map](https://github.com/MacsInSpace/mib-cluster-map), which puts the phone's
 Google Maps on the digital cluster. This repository adds two things on top of it:
