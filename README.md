@@ -36,7 +36,7 @@ dot redrawn, only the Google logo is original:
 - **Everything that had not already been tested by others was built, tested and safeguarded by Claude Opus 5.6.**
 - I worked only with Astra 6.3, Opus 5.5 and Opus 5.6. In my opinion Opus 5.6 could have done all of it alone.
 - One car, one firmware: VW Golf 7.5, Discover Pro, digital cluster, train **`MHI2_ER_VWG13_P4174`**,
-  mib-cluster-map **v1.2.22**, Android Auto over a wireless adapter. Other trains need their own check.
+  mib-cluster-map **v1.2.22**, Android Auto over an AAWireless TWO+ adapter. Other trains need their own check.
 
 The point of this repository: **someone without technical knowledge can do this too**, by giving an AI assistant the
 right information. [AGENTS.md](AGENTS.md) is written for that assistant and holds everything we learned.
@@ -151,5 +151,5 @@ Folder names, comments and log messages are German. AGENTS.md has a glossary.
   shows a few lines of a song on the display. Song and lyrics belong to their owners.
 - **Open Sans** (Apache License 2.0, see `aid-java/werkzeug/schrift/`).
 
-GPL-3.0, like mib-cluster-map. See [LICENSE](LICENSE). Not affiliated with or endorsed by Volkswagen AG, Harman, Google
+Free for everyone to use, change and share: GPL-3.0, like mib-cluster-map. See [LICENSE](LICENSE). Not affiliated with or endorsed by Volkswagen AG, Harman, Google
 or Spotify. All trademarks belong to their owners.

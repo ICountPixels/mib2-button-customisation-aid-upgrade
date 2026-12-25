@@ -22,7 +22,7 @@ only tested on a laptop. Do not blur that line when you talk to your user.
 | Car | VW Golf 7.5, Discover Pro (MIB2.5 High), digital cluster, 800 x 480 map window |
 | Firmware | `MHI2_ER_VWG13_P4174` |
 | Base package | MacsInSpace/mib-cluster-map v1.2.22 with NavActiveIgnore and `CLUSTERMAP_MUSIC_INFO=1` |
-| Phone | Android 17, Android Auto 18.2, Spotify, wireless adapter |
+| Phone | Android 17, Android Auto 18.2, Spotify, AAWireless TWO+ adapter |
 | Laptop | Windows 11, PowerShell 5.1, OpenSSH, JDK 17 |
 
 ## What runs where
