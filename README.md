@@ -2,11 +2,8 @@
 
 **Voice key remapping and live lyrics on the VW digital cluster (AID), MIB2.5 High**
 
-> [!IMPORTANT]
-> I share these experiences **for information only**. **I do not provide help or support if you run into problems.**
-> Use at your own risk.
->
-> Issues are open so that users can help each other. I cannot provide support myself.
+Shared for information and free to use, at your own risk. I cannot offer support, but issues are open so that users can
+help each other.
 
 An add-on for [MacsInSpace/mib-cluster-map](https://github.com/MacsInSpace/mib-cluster-map), which puts the phone's
 Google Maps on the digital cluster. This repository adds two things on top of it:
@@ -24,17 +21,16 @@ dot redrawn, only the Google logo is original:
 
 <img src="media/google-maps-on-cluster.jpg" width="560" alt="Google Maps on the cluster, map content removed">
 
-> [!NOTE]
-> **A video of Google Maps in action on the cluster is coming soon.** For privacy reasons I had to make the map
-> unrecognisable for now.
+A video of Google Maps in action on the cluster is coming soon. For privacy reasons I had to make the map unrecognisable
+for now.
 
-## Read this first
+## Good to know
 
-> [!CAUTION]
-> **Everything here is at your own risk.** I only share what I found out. No warranty, no support. These
-> changes replace a file on the head unit. A mistake can leave the centre screen black. Use it only on a car you own,
-> only while parked, and only once you have a tested way back.
-> Moving text can distract. Do not operate this or read lyrics while driving.
+This changes software in the car. Even if you do everything correctly, some risk always remains. In the worst case the
+centre screen stays black, so test the way back first and work on it only while parked.
+
+Moving text on the cluster can be very distracting for some people, especially with ADHD. Everyone decides for themselves
+whether to use it, at their own risk.
 
 - **I have no programming skills.** I made the decisions, pressed the buttons in the car and took the videos.
 - **Everything that had not already been tested by others was built, tested and safeguarded by Claude Opus 5.6.**
