@@ -24,6 +24,10 @@ dot redrawn, only the Google logo is original:
 
 <img src="media/google-maps-on-cluster.jpg" width="560" alt="Google Maps on the cluster, map content removed">
 
+> [!NOTE]
+> **A video of Google Maps in action on the cluster is coming soon.** For privacy reasons I had to make the map
+> unrecognisable for now.
+
 ## Read this first
 
 > [!CAUTION]
